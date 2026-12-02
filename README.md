@@ -2,7 +2,7 @@
 
 <img src="logo0.png" alt="RivoCode Logo" width="120" height="120" />
 
-# RivoCode CLI
+# RivoCode CLI.
 
 **A modern, terminal-native AI coding assistant built for speed, full codebase awareness, and multi-file workflows.**
 
